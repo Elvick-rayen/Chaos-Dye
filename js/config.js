@@ -65,7 +65,7 @@ const PRODUCTS = [
   },
    {
     id: "candy-spiral",
-    name: "GCandy Spiral",
+    name: "Candy Spiral",
     image: "assets/products/candySpiral.jpeg",
     price: 28,
     currency: "$",
