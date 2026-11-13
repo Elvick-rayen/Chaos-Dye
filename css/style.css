@@ -581,6 +581,9 @@ p { margin: 0; }
   letter-spacing: -0.01em;
   line-height: 1.15;
   min-width: 0;
+  /* Reserve two lines so a one-line name leaves the same space as a
+     wrapped one and the rows underneath stay aligned. */
+  min-height: 2.3em;
 }
 
 .product-card__price {
@@ -598,7 +601,10 @@ p { margin: 0; }
 
 .product-card__desc { display: none; }
 
-.product-card .btn { margin-top: 12px; }
+/* Button sits at the bottom of the card, so every button in a row lines
+   up no matter how long the names are. */
+.product-card .btn { margin-top: auto; }
+.product-card__body > .product-card__size { margin-bottom: 12px; }
 
 .empty-state {
   grid-column: 1 / -1;
@@ -622,7 +628,6 @@ p { margin: 0; }
     color: var(--ink-soft);
     font-size: 0.9rem;
   }
-  .product-card .btn { margin-top: auto; }
   .product-card__body > .product-card__size { margin-bottom: 14px; }
 }
 
