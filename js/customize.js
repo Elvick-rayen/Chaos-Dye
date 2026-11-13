@@ -361,21 +361,21 @@ function buildCustomOrderMessage() {
   const design = DESIGNS.find(d => d.id === state.designId);
 
   const lines = [
-    "Hello! 👋",
+    "Hello!",
     "",
     "I'd like to order a custom tie-dye T-shirt.",
     "",
-    `🎨 Design: ${design ? design.name : "-"}`,
+    `Design: ${design ? design.name : "-"}`,
     "",
-    "🌈 Colors:",
+    "Colors:",
     ...selectedColors().map((c, i) => `${i + 1}. ${c.name}`),
     "",
-    `👕 Size: ${state.size}`,
-    `📦 Quantity: ${state.quantity}`
+    `Size: ${state.size}`,
+    `Quantity: ${state.quantity}`
   ];
 
   if (state.notes) {
-    lines.push("", "📝 Special requests:", state.notes);
+    lines.push("", "Special requests:", state.notes);
   }
 
   lines.push("", "Please let me know the price and when it can be ready.");

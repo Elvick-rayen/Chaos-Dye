@@ -81,13 +81,13 @@ function formatPrice(product) {
 
 function buildProductMessage(product) {
   return [
-    "Hello! 👋",
+    "Hello!",
     "",
     "I would like to order this tie-dye shirt:",
     "",
-    `👕 ${product.name}`,
-    `📏 Size: ${product.size}`,
-    `💵 Price: ${formatPrice(product)}`,
+    `${product.name}`,
+    `Size: ${product.size}`,
+    `Price: ${formatPrice(product)}`,
     "",
     "Is it still available?"
   ].join("\n");

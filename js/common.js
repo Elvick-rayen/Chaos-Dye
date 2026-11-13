@@ -4,7 +4,7 @@
    from config.js, and small utilities.
    ============================================================ */
 
-const GENERAL_MESSAGE = "Hello! 👋 I have a question about your tie-dye shirts.";
+const GENERAL_MESSAGE = "Hello! I have a question about your tie-dye shirts.";
 
 /**
  * Builds a wa.me link with a URL-encoded message.
