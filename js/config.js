@@ -96,7 +96,7 @@ const PRODUCTS = [
    {
     id: "blaze",
     name: "Blaze",
-    image: "assets/products/blaze.jpeg",
+    image: "assets/products/blaze.jpg",
     price: 25,
     currency: "$",
     size: "L",
