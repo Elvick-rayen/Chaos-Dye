@@ -93,6 +93,16 @@ const PRODUCTS = [
     description: "",
     available: true
   },
+   {
+    id: "blaze",
+    name: "Blaze",
+    image: "assets/products/blaze.jpeg",
+    price: 25,
+    currency: "$",
+    size: "L",
+    description: "",
+    available: true
+  },
   {
     id: "the-psychedelic",
     name: "The Psychedelic",
